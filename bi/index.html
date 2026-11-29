@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#10050b">
+<title>یک دنیای کوچیک برای تو</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="music-gate" id="musicGate" role="dialog" aria-modal="true" aria-label="ورود به سورپرایز">
+  <div class="gate-stars">✦　♡　✧</div>
+  <p class="gate-kicker">A LITTLE SURPRISE FOR YOU</p>
+  <h1>آماده‌ای وارد دنیای خودت بشی؟</h1>
+  <p>صدا رو روشن کن و بذار سورپرایز شروع بشه…</p>
+  <button id="startSurpriseBtn" type="button">ورود با موسیقی <span>♫</span></button>
+  <small>برای شروع، فقط یک لمس کوچولو کافیه</small>
+</div>
+<div class="grain"></div><div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+<header class="topbar"><span>09 / 09</span><span class="top-mark">✦</span><button id="musicBtn" class="music-btn" aria-label="پخش موسیقی">♫ <small>MUSIC</small></button></header>
+<main>
+<section class="hero" id="home"><div class="moon-glow"></div><div class="dragon-wrap" aria-label="اژدهای زرشکی متحرک">
+<svg class="dragon" viewBox="0 0 440 340" role="img" aria-label="اژدهای کوچولوی زرشکی و بامزه">
+<defs>
+ <linearGradient id="babyBody" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#c95b78"/><stop offset=".42" stop-color="#851536"/><stop offset="1" stop-color="#280516"/></linearGradient>
+ <linearGradient id="babyWing" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#a82c51"/><stop offset=".55" stop-color="#501027"/><stop offset="1" stop-color="#190511"/></linearGradient>
+ <radialGradient id="babyCheek"><stop stop-color="#ff9aae" stop-opacity=".95"/><stop offset="1" stop-color="#ff9aae" stop-opacity="0"/></radialGradient>
+ <filter id="babyGlow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<!-- tail -->
+<g class="baby-tail"><path d="M158 238 C92 266 64 303 25 277 C4 263 13 239 34 240 C20 222 2 231 5 254 C9 292 57 316 95 297 C127 282 151 267 181 265" fill="none" stroke="url(#babyBody)" stroke-width="24" stroke-linecap="round"/><path d="M19 240 Q-1 217 8 204 Q34 213 40 239Z" fill="#f16b91" stroke="#ffb6c5" stroke-width="3"/></g>
+<!-- subtle dark crest spikes for a bolder silhouette -->
+<g fill="#4b0a25" stroke="#d77a94" stroke-width="2.5" stroke-linejoin="round"><path d="M173 103 L158 65 L190 88Z"/><path d="M201 86 L197 47 L222 83Z"/><path d="M239 84 L260 48 L259 99Z"/><path d="M269 105 L302 78 L287 125Z"/></g>
+<!-- wings -->
+<g class="baby-wing wing-left"><path d="M177 160 C142 89 82 71 48 91 C76 112 69 139 37 151 C83 151 105 177 108 209 C133 184 153 179 177 190Z" fill="url(#babyWing)" stroke="#ffb7c7" stroke-width="4"/><path d="M58 101 Q105 145 109 202 M58 101 Q126 112 163 176" fill="none" stroke="#ffb7c7" stroke-width="3" opacity=".7"/></g>
+<g class="baby-wing wing-right"><path d="M255 157 C287 83 350 69 386 91 C357 114 366 139 399 151 C352 154 330 179 326 210 C300 186 279 179 255 190Z" fill="url(#babyWing)" stroke="#ffb7c7" stroke-width="4"/><path d="M376 101 Q330 145 326 202 M376 101 Q309 112 270 176" fill="none" stroke="#ffb7c7" stroke-width="3" opacity=".7"/></g>
+<!-- body -->
+<ellipse cx="220" cy="224" rx="91" ry="76" fill="url(#babyBody)" stroke="#ffc0ce" stroke-width="4"/>
+<ellipse cx="224" cy="245" rx="49" ry="43" fill="#d87991" opacity=".42"/>
+<g fill="none" stroke="#5b102b" stroke-width="3" opacity=".65"><path d="M191 218 Q220 232 249 218 M183 233 Q220 249 257 233 M187 249 Q220 264 253 249"/></g>
+<g fill="#e8a0af" stroke="#4a0a23" stroke-width="2"><path d="M185 282 l-7 17 14 -5 8 10 4 -20Z"/><path d="M251 282 l-2 20 10 -10 12 6 -4 -18Z"/></g>
+<path d="M184 285 Q175 312 195 313 Q215 313 215 288 M247 288 Q246 313 268 311 Q287 308 271 282" fill="#9c1745" stroke="#ffb7c7" stroke-width="4"/>
+<!-- head -->
+<g class="baby-head"><path d="M151 161 C147 105 190 75 239 82 C287 88 312 125 298 174 C289 210 258 226 216 221 C177 217 155 196 151 161Z" fill="url(#babyBody)" stroke="#ffc0ce" stroke-width="4"/>
+ <path d="M177 103 Q151 53 188 70 Q205 78 207 94 M256 91 Q277 47 294 74 Q301 89 278 110" fill="#8d1640" stroke="#ffb8c8" stroke-width="5" stroke-linecap="round"/>
+ <ellipse cx="190" cy="157" rx="12" ry="17" fill="#f8e8d4"/><ellipse cx="258" cy="157" rx="12" ry="17" fill="#f8e8d4"/><ellipse cx="194" cy="159" rx="5" ry="10" fill="#32101d"/><ellipse cx="254" cy="159" rx="5" ry="10" fill="#32101d"/><circle cx="196" cy="154" r="3" fill="white"/><circle cx="256" cy="154" r="3" fill="white"/>
+ <path d="M177 139 Q190 129 203 137 M245 137 Q259 129 271 139" fill="none" stroke="#3b081c" stroke-width="5" stroke-linecap="round"/>
+ <ellipse cx="166" cy="183" rx="19" ry="10" fill="url(#babyCheek)"/><ellipse cx="279" cy="183" rx="19" ry="10" fill="url(#babyCheek)"/>
+ <path d="M213 184 Q222 193 231 184" fill="none" stroke="#5b102c" stroke-width="4" stroke-linecap="round"/><path d="M210 199 Q222 207 234 199" fill="none" stroke="#ffdae1" stroke-width="2.5" stroke-linecap="round"/>
+ <path d="M220 91 l-8 -16 17 9 13 -12 2 20" fill="#ffd58b" stroke="#ffedbd" stroke-width="3" stroke-linejoin="round"/>
+</g>
+<g class="baby-sparkles" fill="#ffe1a0" filter="url(#babyGlow)"><path d="M83 57 l6 15 15 6 -15 6 -6 15 -6 -15 -15 -6 15 -6Z"/><path d="M352 42 l5 12 12 5 -12 5 -5 12 -5 -12 -12 -5 12 -5Z"/><path d="M335 260 l4 10 10 4 -10 4 -4 10 -4 -10 -10 -4 10 -4Z"/></g>
+<path class="baby-heart-float" d="M324 116 C315 105 297 114 303 128 C308 139 324 147 324 147 C324 147 342 135 345 124 C348 110 330 105 324 116Z" fill="#ff8da8" stroke="#ffd0d9" stroke-width="2"/>
+</svg><span class="dragon-spark">✦</span><span class="dragon-heart-decor">♡</span></div>
+<div class="hero-copy"><p class="eyebrow">A LITTLE MAGIC, JUST FOR YOU</p><h1>خب خب… امروز <em>نوبت توئه!</em></h1><p class="subline">Not an ordinary day. Not an ordinary girl.</p><p class="hero-note">یه نفر اینجا هست که قراره امروز حسابی لوس بشه… حدس بزن کی؟</p><button class="enter-btn" id="enterBtn"><span>وارد دنیای خودت شو</span><b>✦</b></button></div>
+<div class="hero-foot"><span>MADE WITH A LITTLE CHAOS & A LOT OF LOVE</span><span>SCROLL TO EXPLORE ↓</span></div></section>
+<section class="chapter hidden" id="chapter"><div class="section-kicker">CHAPTER 01 / THE MAIN CHARACTER</div><h2>اول از همه… <em>خانومِ خودِ خودت!</em></h2><p class="intro">می‌دونی چیه؟ بعضی آدما لازم نیست کار خاصی بکنن؛ همین که خودشونن کافیه تا حال و هوای یه روز عوض بشه. تو از همونایی. البته زیادی هم به خودت نگیر، هنوز کلی شیطنت‌هات مونده! :)</p>
+<div class="fire-gallery" aria-label="قاب عکس‌ها دور آتش">
+  <figure class="photo-card gallery-photo gallery-top-left"><img src="images/photo-1.jpg" alt="لحظه‌ای از او کنار آتش"><figcaption>HER LITTLE MOMENTS <span>01</span></figcaption></figure>
+  <figure class="photo-card gallery-photo gallery-bottom-left"><img src="images/photo-2.jpg" alt="یکی از عکس‌های او"><figcaption>THE WAY SHE IS <span>02</span></figcaption></figure>
+  <figure class="fire-center"><span class="fire-orbit"></span><img src="images/central-fire.jpg" alt="آتش در مرکز قاب"><figcaption><span>THE HEART OF THIS FRAME</span><b>✦</b></figcaption></figure>
+  <figure class="photo-card gallery-photo gallery-top-right"><img src="images/photo-3.jpg" alt="لحظه‌ای در نور آبی"><figcaption>IN HER OWN WORLD <span>03</span></figcaption></figure>
+  <figure class="photo-card gallery-photo gallery-bottom-right"><img src="images/photo-4.jpg" alt="یکی از عکس‌های او"><figcaption>ONE MORE REASON <span>04</span></figcaption></figure>
+</div><p class="photo-caption">چهار قاب از تو، یک آتش در میانشان؛ انگار تمام نگاه‌ها به یک نقطه ختم می‌شوند. ♡</p></section>
+<section class="story hidden" id="story"><div class="section-kicker">CHAPTER 02 / A VERY IMPORTANT QUESTION</div><h2>یه اعتراف کوچولو… <em>آماده‌ای؟</em></h2><p class="story-lead">این سایت یه سازنده‌ی خیلی جدی داشته… که وسط کار هی حواسش پرت یه نفر می‌شده. به نظرت اون یه نفر کیه؟</p><div class="choice-grid" id="choiceGrid"><button class="choice" data-answer="wrong">اژدهای بداخلاق سایت 🐉</button><button class="choice" data-answer="right">همون آدمِ قشنگی که تولدشه ♡</button><button class="choice" data-answer="wrong">خودِ دکمه‌های سایت!</button></div><p class="choice-result" id="choiceResult" aria-live="polite"></p><div class="story-card"><span class="story-number">A LITTLE NOTE</span><p>راستش ساختن این صفحه بهونه‌ای بود که یه بار دیگه بهت بگم بودنت برام مهمه. حتی وقتی دوریم، حتی وقتی فقط از پشت صفحه با هم حرف می‌زنیم، باز هم می‌تونی روزمو قشنگ‌تر کنی.</p></div></section>
+<section class="tease hidden" id="secrets"><div class="tiny-star">✦</div><div class="section-kicker">CHAPTER 03 / UNLOCK THE LITTLE SECRETS</div><h2>فکر کردی همین بود؟ <em>نه خانوم!</em></h2><p class="secret-intro">چهار تا مرحله‌ی کوچولو برات گذاشتم. هر بار که بزنی، یه تیکه‌ی تازه باز می‌شه. تقلب هم ممنوع؛ اژدها حواسش هست! 🐉</p>
+<div class="secret-layout"><div class="secret-box"><div class="secret-progress"><span id="secretCount">SECRET 01 / 04</span><span class="progress-track"><i id="progressFill"></i></span></div><p id="secretText" class="secret-text">برای باز کردن اولین راز، دکمه رو بزن…</p><button id="secretBtn" class="text-btn">راز بعدی رو باز کن <span>↙</span></button></div>
+<div class="heart-puzzle-wrap" id="heartPuzzleWrap"><button class="heart-reveal-btn" id="heartRevealBtn" type="button" aria-expanded="false">یه سورپرایز کوچیک اینجاست… ♥</button><div class="heart-puzzle-content" id="heartPuzzleContent" aria-hidden="true"><div class="heart-label">A LITTLE PIECE OF MY HEART</div><svg class="heart-puzzle" viewBox="0 0 300 270" role="img" aria-label="قلب چهار تکه که با باز شدن رازها کامل می‌شود"><defs><clipPath id="heartClip"><path d="M150 250 C120 220 25 157 25 88 C25 20 110 5 150 65 C190 5 275 20 275 88 C275 157 180 220 150 250Z"/></clipPath></defs><g clip-path="url(#heartClip)"><rect class="heart-piece piece-0" x="0" y="0" width="150" height="135"/><rect class="heart-piece piece-1" x="150" y="0" width="150" height="135"/><rect class="heart-piece piece-2" x="0" y="135" width="150" height="135"/><rect class="heart-piece piece-3" x="150" y="135" width="150" height="135"/><path d="M150 0 V270 M0 135 H300" stroke="#f3a0ae" stroke-width="5" stroke-dasharray="7 7" fill="none"/></g><path d="M150 250 C120 220 25 157 25 88 C25 20 110 5 150 65 C190 5 275 20 275 88 C275 157 180 220 150 250Z" fill="none" stroke="#f4a2b0" stroke-width="5"/></svg><div class="heart-status" id="heartStatus">۰ از ۴ تکه باز شده</div></div></div></div></section>
+<section class="heart-section hidden" id="heartSection"><div class="section-kicker">CHAPTER 04 / A SOFTER MOMENT</div><div class="heart-symbol">♡</div><h2>یه چیزایی رو شاید <em>کم گفته باشم…</em></h2><p>مثلاً اینکه چقدر دوست دارم صدای خنده‌تو بشنوم. اینکه حتی یه پیام ساده از تو می‌تونه وسط یه روز شلوغ حالمو بهتر کنه. اینکه دلم می‌خواد امسال کلی اتفاق خوب برات بیفته و من از دور، با ذوق، تماشاشون کنم.</p><p class="english">Distance can keep us apart for a while, but it can't make you any less special to me.</p></section>
+<section class="wonder-section hidden" id="wonder">
+<div class="section-kicker">CHAPTER 05 / CLASSIFIED CASE FILE 009</div>
+<div class="case-topline"><span class="case-seal">TOP SECRET</span><span class="case-number">CASE Nº 009 — ONLY FOR HER EYES</span></div>
+<h2>پرونده‌ی شماره‌ی ۰۹… <em>رازِ دزدیده شدن قلب اژدها!</em></h2>
+<p class="wonder-intro">دیشب قلب اژدهای زرشکی ناپدید شده. چهار سرنخ توی صحنه جا مونده؛ همه‌شون رو پیدا کن، مدارک رو کنار هم بذار و آخرش مظنون اصلی رو انتخاب کن. کارآگاه، پرونده دست توئه!</p>
+<div class="case-brief"><span class="brief-icon">⌕</span><div><b>مأموریت تو</b><p>چهار مدرک رو بررسی کن. بعد از کامل شدن شواهد، می‌تونی حکم نهایی رو صادر کنی.</p></div><div class="case-counter"><strong id="clueCount">۰ / ۴</strong><small>CLUES FOUND</small></div></div>
+<div class="evidence-board"><div class="board-heading"><span>▤ EVIDENCE BOARD</span><span>مدارک جمع‌آوری‌شده <i id="evidenceDots">○ ○ ○ ○</i></span></div>
+<div class="wonder-cards">
+ <button class="wonder-card" type="button" aria-expanded="false"><span class="card-stamp">EVIDENCE 01</span><span class="evidence-icon">◈</span><span class="card-front">مدرک اول: ردِ یک لبخند<b>برای بررسی مدرک کلیک کن</b></span><span class="card-back"><small>CLUE #01 — THE SMILE</small>گزارش شاهد: یک خنده‌ی خاص ثبت شده که حتی روزهای معمولی رو هم قشنگ می‌کنه. اژدها بعد از شنیدنش دیگه نتونسته اخمو بمونه.</span><span class="evidence-status">SEALED</span></button>
+ <button class="wonder-card" type="button" aria-expanded="false"><span class="card-stamp">EVIDENCE 02</span><span class="evidence-icon">⌁</span><span class="card-front">مدرک دوم: پیام مرموز<b>بازش کن تا جزئیات معلوم شه</b></span><span class="card-back"><small>CLUE #02 — THE MESSAGE</small>آخرین پیام ثبت‌شده کوتاه بوده، اما اثرش عجیب زیاد: حالِ سازنده‌ی سایت رو از این رو به اون رو کرده.</span><span class="evidence-status">SEALED</span></button>
+ <button class="wonder-card" type="button" aria-expanded="false"><span class="card-stamp">EVIDENCE 03</span><span class="evidence-icon">✧</span><span class="card-front">مدرک سوم: اثر انگشت<b>اثر رو لمس کن و بخون</b></span><span class="card-back"><small>CLUE #03 — THE FINGERPRINT</small>روی تمام لحظه‌های خوب، یک اثر مشترک دیده می‌شه: مهربونی، شیطنت و حضوری که حتی از راه دور هم حس می‌شه.</span><span class="evidence-status">SEALED</span></button>
+ <button class="wonder-card" type="button" aria-expanded="false"><span class="card-stamp">EVIDENCE 04</span><span class="evidence-icon">♜</span><span class="card-front">مدرک چهارم: یادداشت محرمانه<b>آخرین سرنخ رو کشف کن</b></span><span class="card-back"><small>CLUE #04 — THE LAST NOTE</small>در یادداشت آخر نوشته شده: «این شخص فقط قلب اژدها رو نبرده؛ یه گوشه از فکر و خیال سازنده‌ی سایت رو هم برای خودش نگه داشته.»</span><span class="evidence-status">SEALED</span></button>
+</div></div>
+<div class="deduction-panel" id="deductionPanel" hidden><div class="deduction-stamp">ALL EVIDENCE COLLECTED</div><h3>وقتِ نتیجه‌گیریه، کارآگاه!</h3><p>با توجه به مدارکی که پیدا کردی، مظنون اصلی کیه؟</p><div class="suspect-grid"><button class="suspect-choice" data-suspect="dragon">🐉 اژدهای زرشکی</button><button class="suspect-choice" data-suspect="maker">🕵️ سازنده‌ی سایت</button><button class="suspect-choice" data-suspect="birthday">♡ خانومِ تولد</button></div><p class="deduction-result" id="deductionResult" aria-live="polite"></p></div>
+<div class="wonder-finale" id="wonderFinale" hidden><span>✦ CASE CLOSED / پرونده مختومه شد ✦</span><p>حکم نهایی: قلب اژدها با رضایت کامل تقدیمِ خانومِ تولد شده! ❤️ اتهام اصلی هم اینه که بدون اجازه، زیادی دوست‌داشتنی شده‌ای. مجازات: یک سال کامل خوشحالی، اتفاق‌های قشنگ و کلی عشق. تولدت مبارک، رئیسِ این پرونده!</p></div>
+<div class="wonder-decor" aria-hidden="true">⌁　✦　♡　✧　⌁</div>
+</section>
+<section class="final hidden" id="final"><p class="section-kicker">THE FINAL SCENE / 09.09</p><div class="final-symbol">✧</div><h2>تولدت مبارک، <em>قشنگ‌ترین اتفاقِ من.</em></h2><p>امیدوارم سال جدید زندگیت پر از خنده‌هایی باشه که از ته دلن، آرزوهایی که یکی‌یکی واقعی می‌شن و لحظه‌هایی که دلت بخواد نگهشون داری. امیدوارم همیشه همون‌قدر که لایقشی، دوست داشته بشی، خوشحال باشی و بدرخشی.</p><p>و حالا یه درخواست کوچولو: امروز به خودت سخت نگیر، حسابی خوش بگذرون و بذار یکم بیشتر از همیشه لوسِ دنیا باشی. این یکی رو دیگه حقته! :)</p><p class="english">I hope life is gentle with you, generous with beautiful surprises, and full of reasons to smile. Happy birthday. ♡</p><div class="signature">— از طرف کسی که خیلی بیشتر از چیزی که فکر می‌کنی دوستت داره ♡</div><div class="made-with-love">
+  <span class="signature-ornament">✦ ───────── ✦</span>
+  <span class="signature-kicker">A GIFT MADE WITH LOVE</span>
+  <span class="signature-main">ساخته شده با عشق</span>
+  <span class="signature-name">از طرفِ <b>بِهراد</b> <span class="signature-heart">♥</span></span>
+  <span class="signature-ornament bottom">✦ ───────── ✦</span>
+</div>
+<div class="closing-line">خب، اینم از سورپرایزت! حالا نوبت توئه که یه جوری خوشحالم کنی که تا صبح یادم نره امشب چه شبی بود. ❤️</div><button id="replayBtn" class="replay-btn">از اول دوباره ببین ↺</button></section>
+</main><footer>09 / 09 <span>END OF THIS LITTLE UNIVERSE — OR MAYBE JUST THE BEGINNING</span></footer>
+<audio id="bgMusic" src="music/gharibe.mp3" preload="none" loop></audio><script src="script.js"></script>
+</body></html>
